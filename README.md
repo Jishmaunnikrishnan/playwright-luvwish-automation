@@ -20,7 +20,7 @@ This project uses Playwright and TypeScript to automate tests for the Luvwish e-
 - Test add-to-cart functionality
 - Test product search functionality
 
-*Note: Some scenarios may require adjustments depending on website availability or changes to the website.*
+
 
 ## How to Run
 
